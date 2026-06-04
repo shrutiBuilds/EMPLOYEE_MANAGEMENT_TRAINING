@@ -1,0 +1,22 @@
+Alembic Database Migrations
+===========================
+
+This folder contains Alembic migration scripts for the Employee Management System.
+
+Common Commands
+---------------
+
+# Generate a new auto-migration after changing models:
+alembic revision --autogenerate -m "add employee table"
+
+# Apply all pending migrations:
+alembic upgrade head
+
+# Roll back the last migration:
+alembic downgrade -1
+
+# View migration history:
+alembic history --verbose
+
+# Check current revision applied to the database:
+alembic current
